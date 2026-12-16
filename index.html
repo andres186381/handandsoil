@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hand &amp; Soil — stories of the hands that make</title>
+<meta name="description" content="Long-form stories about craft, land and the women who keep tradition alive.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  EDIT HERE. Every outbound link lives in this block.
+  To add a section later (shop, events), copy a <section class="block"> below and add a nav link.
+-->
+<script>
+window.SITE = {
+  substack:  "https://handandsoil.substack.com",
+  subscribe: "https://handandsoil.substack.com/subscribe",
+  support:   "https://handandsoil.substack.com/subscribe",  /* PLACEHOLDER: swap for Ko-fi / Stripe / Buy Me a Coffee link */
+  instagram: "https://www.instagram.com/handandsoil/"
+};
+</script>
+
+<header class="top">
+  <a class="mark" href="#/">Hand <i>&amp;</i> Soil</a>
+  <nav><a href="#stories">Stories</a><span>//</span><a href="#support">Support</a></nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <p class="eyebrow">Weaving · plant dyes · land · women's craft</p>
+    <h1>Stories that stay, <em>faces that matter.</em></h1>
+    <p class="lede">Long-form portraits of the people who still make things by hand, and of what they carry into the future.</p>
+    <div class="actions">
+      <a class="btn solid" data-link="subscribe">Subscribe free</a>
+      <a class="btn" data-link="support">Support the work</a>
+    </div>
+  </section>
+
+  <section class="block" id="stories">
+    <div class="block-head"><p class="eyebrow">The latest</p><h2>Stories</h2></div>
+    <ol class="posts" id="posts"><li class="muted">Loading stories…</li></ol>
+    <a class="more" data-link="substack">All stories on Substack →</a>
+  </section>
+
+  <section class="block support" id="support">
+    <div class="block-head"><p class="eyebrow">Keep the looms turning</p><h2>Support</h2></div>
+    <p>Hand &amp; Soil is reader-funded. Every gift pays for travel to the villages, the time spent listening, and the printing of these stories.</p>
+    <div class="actions">
+      <a class="btn solid" data-link="support">Give a gift</a>
+      <a class="btn" data-link="subscribe">Become a paid subscriber</a>
+    </div>
+  </section>
+
+  <!-- FUTURE: <section class="block" id="shop">…</section>  <section class="block" id="events">…</section> -->
+</main>
+
+<article id="reader" hidden></article>
+
+<footer class="foot">
+  <a data-link="instagram">Instagram</a><span>//</span><a data-link="substack">Substack</a>
+  <p>© Hand &amp; Soil</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
